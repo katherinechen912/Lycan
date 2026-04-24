@@ -1,4 +1,6 @@
 Lycan – A Multiplayer Werewolf Moderator and Player Assistant App
+
+Demo: https://youtu.be/FbAEFSmrZUQ
 1. Context: Where the Previous Update Left Off
 In the previous development update, the project had already moved beyond the concept stage into a functioning iOS prototype. At that point, Lycan already included the core data models, a phase-based GameEngine, JSON board loading, room creation and joining, a multiplayer lobby, judge mode, role reveal, day/night phase flow, voting-related logic, and a grimoire/reference section. The earlier report also documented that MultipeerConnectivity had begun working on real hardware and that I was starting to redesign the day discussion experience toward a clearer speaker-order system rather than only a single overall timer.
 2. Major Progress Since the Previous Submission
