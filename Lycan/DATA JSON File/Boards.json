@@ -1,0 +1,498 @@
+{
+  "boards": [
+    {
+      "id": "board_4_mvp",
+      "title_zh": "4人极简破冰局",
+      "title_en": "4-Player MVP",
+      "playerCount": 4,
+      "roles": [
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 1, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 2, "icon": "poster_villager" },
+        { "name_zh": "预言家", "name_en": "Seer", "count": 1, "icon": "poster_seer" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target."
+        },
+        {
+          "actorId": "seer",
+          "actionKey": "check_faction",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "预言家请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Seer, open your eyes. Choose a player to investigate."
+        }
+      ],
+      "rules_zh": [
+        "出局玩家不公开身份牌",
+        "无警长竞选环节",
+        "狼人达到与好人阵营人数相等时，狼人获胜",
+        "狼人出局，好人获胜"
+      ],
+      "rules_en": [
+        "Eliminated players do not reveal their identity cards.",
+        "There is no Sheriff election in this board.",
+        "The wolf faction wins when the number of living wolves reaches parity with the living good players.",
+        "The good faction wins when the wolf is exiled."
+      ],
+      "tips_zh": [ "预言家每晚可查验一名玩家是好人还是狼人。" ],
+      "tips_en": [ "The Seer can investigate one player per night to learn their alignment." ]
+    },
+    {
+      "id": "board_6_edge",
+      "title_zh": "6人标准屠边",
+      "title_en": "6-Player Standard",
+      "playerCount": 6,
+      "roles": [
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 2, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 2, "icon": "poster_villager" },
+        { "name_zh": "预言家", "name_en": "Seer", "count": 1, "icon": "poster_seer" },
+        { "name_zh": "守卫", "name_en": "Guard", "count": 1, "icon": "poster_guard" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "guard",
+          "actionKey": "protect",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "守卫请睁眼，请选择今晚要守护的目标。",
+          "judgeScript_en": "Guard, open your eyes. Choose a player to protect."
+        },
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target."
+        },
+        {
+          "actorId": "seer",
+          "actionKey": "check_faction",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "预言家请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Seer, open your eyes. Choose a player to investigate."
+        }
+      ],
+      "rules_zh": [ "出局玩家不公开身份牌", "无警长竞选环节", "狼人杀光所有平民，或杀光所有神职，狼人获胜", "所有狼人出局，好人获胜" ],
+      "rules_en": [ "Roles are not revealed upon elimination", "No Sheriff election", "Wolves win if all Villagers or all Gods are eliminated", "Good faction wins if all Wolves are eliminated" ],
+      "tips_zh": [ "守卫不能连续两晚守护同一名玩家。", "白天发言阶段，狼人可以随时翻牌自爆，直接中断发言进入黑夜。" ],
+      "tips_en": [ "Guard cannot protect the same player on two consecutive nights.", "Wolves can self-destruct during daytime speeches to immediately force the night phase." ]
+    },
+    {
+      "id": "board_9_edge",
+      "title_zh": "9人标准屠边",
+      "title_en": "9-Player Standard",
+      "playerCount": 9,
+      "roles": [
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 3, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 3, "icon": "poster_villager" },
+        { "name_zh": "预言家", "name_en": "Seer", "count": 1, "icon": "poster_seer" },
+        { "name_zh": "女巫", "name_en": "Witch", "count": 1, "icon": "poster_witch" },
+        { "name_zh": "猎人", "name_en": "Hunter", "count": 1, "icon": "poster_hunter" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target."
+        },
+        {
+          "actorId": "witch",
+          "actionKey": "potion",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "WitchPanel",
+          "judgeScript_zh": "女巫请睁眼。今晚这位玩家被击杀了，你是否使用解药？是否使用毒药？",
+          "judgeScript_en": "Witch, open your eyes. This player was attacked. Use elixir? Use poison?"
+        },
+        {
+          "actorId": "seer",
+          "actionKey": "check_faction",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "预言家请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Seer, open your eyes. Choose a player to investigate."
+        },
+        {
+          "actorId": "hunter",
+          "actionKey": "confirm_gun_status",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "HunterPanel",
+          "judgeScript_zh": "猎人请睁眼，确认你的开枪状态。",
+          "judgeScript_en": "Hunter, open your eyes. Confirm your gun status."
+        }
+      ],
+      "rules_zh": [ "出局玩家不公开身份牌", "第一天白天竞选警长", "狼人杀光所有平民，或杀光所有神职，狼人获胜" ],
+      "rules_en": [ "Roles are not revealed upon elimination", "Sheriff is elected on Day 1", "Wolves win if all Villagers or all Gods are eliminated" ],
+      "tips_zh": [ "女巫仅在第一天夜里可以解救自己。", "猎人如果被女巫毒杀，无法开枪。" ],
+      "tips_en": [ "The Witch can only save herself on the first night.", "If a Hunter is killed by poison, they cannot fire their weapon." ]
+    },
+    {
+      "id": "board_12_idiot",
+      "title_zh": "12人预女猎白",
+      "title_en": "12-Player Idiot",
+      "playerCount": 12,
+      "roles": [
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 4, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 4, "icon": "poster_villager" },
+        { "name_zh": "预言家", "name_en": "Seer", "count": 1, "icon": "poster_seer" },
+        { "name_zh": "女巫", "name_en": "Witch", "count": 1, "icon": "poster_witch" },
+        { "name_zh": "猎人", "name_en": "Hunter", "count": 1, "icon": "poster_hunter" },
+        { "name_zh": "白痴", "name_en": "Idiot", "count": 1, "icon": "poster_idiot" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target."
+        },
+        {
+          "actorId": "witch",
+          "actionKey": "potion",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "WitchPanel",
+          "judgeScript_zh": "女巫请睁眼。今晚这位玩家被击杀了，你是否使用解药？是否使用毒药？",
+          "judgeScript_en": "Witch, open your eyes. This player was attacked. Use elixir? Use poison?"
+        },
+        {
+          "actorId": "seer",
+          "actionKey": "check_faction",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "预言家请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Seer, open your eyes. Choose a player to investigate."
+        },
+        {
+          "actorId": "hunter",
+          "actionKey": "confirm_gun_status",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "HunterPanel",
+          "judgeScript_zh": "猎人请睁眼，确认你的开枪状态。",
+          "judgeScript_en": "Hunter, open your eyes. Confirm your gun status."
+        },
+        {
+          "actorId": "idiot",
+          "actionKey": "confirm_identity",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "PassiveIdentityPanel",
+          "judgeScript_zh": "白痴请摘下面罩，确认身份后重新戴好。",
+          "judgeScript_en": "Idiot, remove your mask briefly to confirm your identity, then put it back on."
+        }
+      ],
+      "rules_zh": [ "出局玩家不公开身份牌", "第一天白天竞选警长", "若连续两名狼人自爆，当局警徽被销毁", "狼人杀光所有平民，或杀光所有神职，狼人获胜" ],
+      "rules_en": [ "Roles are not revealed upon elimination", "Sheriff is elected on Day 1", "Two consecutive Wolf explosions will destroy the Sheriff Badge", "Wolves win if all Villagers or all Gods are eliminated" ],
+      "tips_zh": [ "12人局中，女巫任何时候都不能自救。", "白痴被投票出局时可以翻牌自证，翻牌后不会死亡并留在场上。", "翻牌后的白痴可以正常发言，但丧失投票权，且不能再被投票。" ],
+      "tips_en": [ "In 12-player games, the Witch cannot save herself at any time.", "If voted out, the Idiot can reveal their card to survive and stay in the game.", "A revealed Idiot can speak but cannot vote or be voted against." ]
+    },
+    {
+      "id": "board_12_white_wolf",
+      "title_zh": "12人白狼王守卫",
+      "title_en": "12-Player White Wolf King",
+      "playerCount": 12,
+      "roles": [
+        { "name_zh": "白狼王", "name_en": "White Wolf King", "count": 1, "icon": "poster_white_wolf" },
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 3, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 4, "icon": "poster_villager" },
+        { "name_zh": "预言家", "name_en": "Seer", "count": 1, "icon": "poster_seer" },
+        { "name_zh": "女巫", "name_en": "Witch", "count": 1, "icon": "poster_witch" },
+        { "name_zh": "猎人", "name_en": "Hunter", "count": 1, "icon": "poster_hunter" },
+        { "name_zh": "守卫", "name_en": "Guard", "count": 1, "icon": "poster_guard" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "guard",
+          "actionKey": "protect",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "守卫请睁眼，请选择今晚要守护的目标。",
+          "judgeScript_en": "Guard, open your eyes. Choose a player to protect."
+        },
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。白狼王请手势示意。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target. White Wolf King, signal with gestures."
+        },
+        {
+          "actorId": "witch",
+          "actionKey": "potion",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "WitchPanel",
+          "judgeScript_zh": "女巫请睁眼。今晚这位玩家被击杀了，你是否使用解药？是否使用毒药？",
+          "judgeScript_en": "Witch, open your eyes. This player was attacked. Use elixir? Use poison?"
+        },
+        {
+          "actorId": "seer",
+          "actionKey": "check_faction",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "预言家请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Seer, open your eyes. Choose a player to investigate."
+        },
+        {
+          "actorId": "hunter",
+          "actionKey": "confirm_gun_status",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "HunterPanel",
+          "judgeScript_zh": "猎人请睁眼，确认你的开枪状态。",
+          "judgeScript_en": "Hunter, open your eyes. Confirm your gun status."
+        }
+      ],
+      "rules_zh": [ "出局玩家不公开身份牌", "第一天白天竞选警长", "若连续两名狼人自爆，当局警徽被销毁", "狼人杀光所有平民，或杀光所有神职，狼人获胜" ],
+      "rules_en": [ "Roles are not revealed upon elimination", "Sheriff is elected on Day 1", "Two consecutive Wolf explosions will destroy the Sheriff Badge", "Wolves win if all Villagers or all Gods are eliminated" ],
+      "tips_zh": [ "女巫全程不能自救。", "若守卫守护的目标同时被女巫使用了救药，该玩家死亡（同守同救死）。", "白狼王可以随时自爆并带走一名玩家，双方均不发表遗言。" ],
+      "tips_en": [ "The Witch cannot save herself at any time.", "If a guarded player is also saved by the Witch's elixir, they die (Over-healing).", "White Wolf King can explode at any time to kill one player. Neither gets last words." ]
+    },
+    {
+      "id": "board_12_wolfking_dream",
+      "title_zh": "12人狼王摄梦人",
+      "title_en": "12-Player Wolf King & Dream Catcher",
+      "playerCount": 12,
+      "roles": [
+        { "name_zh": "狼王", "name_en": "Wolf King", "count": 1, "icon": "poster_wolf_king" },
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 3, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 4, "icon": "poster_villager" },
+        { "name_zh": "预言家", "name_en": "Seer", "count": 1, "icon": "poster_seer" },
+        { "name_zh": "女巫", "name_en": "Witch", "count": 1, "icon": "poster_witch" },
+        { "name_zh": "猎人", "name_en": "Hunter", "count": 1, "icon": "poster_hunter" },
+        { "name_zh": "摄梦人", "name_en": "Dream Catcher", "count": 1, "icon": "poster_dream_catcher" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "dreamCatcher",
+          "actionKey": "sleepwalk",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "摄梦人请睁眼，请选择今晚的梦游者。",
+          "judgeScript_en": "Dream Catcher, open your eyes. Choose tonight's Sleepwalker."
+        },
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。狼王请手势示意。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target. Wolf King, signal with gestures."
+        },
+        {
+          "actorId": "witch",
+          "actionKey": "potion",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "WitchPanel",
+          "judgeScript_zh": "女巫请睁眼。今晚这位玩家被击杀了，你是否使用解药？是否使用毒药？",
+          "judgeScript_en": "Witch, open your eyes. This player was attacked. Use elixir? Use poison?"
+        },
+        {
+          "actorId": "seer",
+          "actionKey": "check_faction",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "预言家请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Seer, open your eyes. Choose a player to investigate."
+        },
+        {
+          "actorId": "hunter",
+          "actionKey": "confirm_gun_status",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "HunterPanel",
+          "judgeScript_zh": "猎人请睁眼，确认你的开枪状态。",
+          "judgeScript_en": "Hunter, open your eyes. Confirm your gun status."
+        }
+      ],
+      "rules_zh": [ "出局玩家不公开身份牌", "第一天白天竞选警长", "狼人杀光所有平民，或杀光所有神职，狼人获胜" ],
+      "rules_en": [ "Roles are not revealed upon elimination", "Sheriff is elected on Day 1", "Wolves win if all Villagers or all Gods are eliminated" ],
+      "tips_zh": [ "被摄梦人在夜间选中的目标即为'梦游者'。", "梦游者当晚免疫一切夜间伤害（包括狼刀和女巫的毒药）。", "若摄梦人夜间出局，梦游者会随之'梦亡'出局。", "同一名玩家若连续两晚成为梦游者，也会直接出局。" ],
+      "tips_en": [ "The player chosen by the Dream Catcher becomes the 'Sleepwalker'.", "The Sleepwalker is immune to all night damage (Wolf attack, Witch poison).", "If the Dream Catcher dies at night, the Sleepwalker dies with them.", "If a player is chosen as the Sleepwalker for two consecutive nights, they die." ]
+    },
+    {
+      "id": "board_12_mech_wolf",
+      "title_zh": "12人机械狼通灵师",
+      "title_en": "12-Player Mech Wolf & Spirit Caller",
+      "playerCount": 12,
+      "roles": [
+        { "name_zh": "机械狼", "name_en": "Mech Wolf", "count": 1, "icon": "poster_mech_wolf" },
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 3, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 4, "icon": "poster_villager" },
+        { "name_zh": "通灵师", "name_en": "Spirit Caller", "count": 1, "icon": "poster_spirit_caller" },
+        { "name_zh": "女巫", "name_en": "Witch", "count": 1, "icon": "poster_witch" },
+        { "name_zh": "猎人", "name_en": "Hunter", "count": 1, "icon": "poster_hunter" },
+        { "name_zh": "守卫", "name_en": "Guard", "count": 1, "icon": "poster_guard" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "mechWolf",
+          "actionKey": "copy_skill",
+          "timing": "firstNightOnly",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "机械狼请睁眼，请选择今晚要学习技能的目标。",
+          "judgeScript_en": "Mech Wolf, open your eyes. Choose a player whose skill you want to copy."
+        },
+        {
+          "actorId": "guard",
+          "actionKey": "protect",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "守卫请睁眼，请选择今晚要守护的目标。",
+          "judgeScript_en": "Guard, open your eyes. Choose a player to protect."
+        },
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target."
+        },
+        {
+          "actorId": "witch",
+          "actionKey": "potion",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "WitchPanel",
+          "judgeScript_zh": "女巫请睁眼。今晚这位玩家被击杀了，你是否使用解药？是否使用毒药？",
+          "judgeScript_en": "Witch, open your eyes. This player was attacked. Use elixir? Use poison?"
+        },
+        {
+          "actorId": "hunter",
+          "actionKey": "confirm_gun_status",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "HunterPanel",
+          "judgeScript_zh": "猎人请睁眼，确认你的开枪状态。",
+          "judgeScript_en": "Hunter, open your eyes. Confirm your gun status."
+        },
+        {
+          "actorId": "spiritCaller",
+          "actionKey": "check_exact_role",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "通灵师请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Spirit Caller, open your eyes. Choose a player to investigate."
+        }
+      ],
+      "rules_zh": [ "出局玩家不公开身份牌", "第一天白天竞选警长", "机械狼属于狼人阵营，通灵师属于神职阵营" ],
+      "rules_en": [ "Roles are not revealed upon elimination", "Sheriff is elected on Day 1", "Mech Wolf is a Werewolf, Spirit Caller is a God" ],
+      "tips_zh": [ "女巫全程不能自救。", "通灵师每晚查验的是玩家的【具体身份牌】（如查出是女巫、平民等），而不仅仅是阵营。", "机械狼首夜单独睁眼，可学习场上一名玩家的技能，后续夜晚如果学的是神职技能，将按该神职顺序睁眼发动。", "通灵师排在最后睁眼，因为法官需要在所有行动结束后才能确认所有玩家的最终身份信息。" ],
+      "tips_en": [ "The Witch cannot save herself at any time.", "The Spirit Caller verifies a player's EXACT role card, not just their faction.", "The Mech Wolf wakes up alone on night 1 to copy a skill. It will wake up on subsequent nights according to the copied role's phase.", "Spirit Caller wakes up LAST because the judge needs all actions resolved before revealing exact identity info." ]
+    },
+    {
+      "id": "board_12_treasure_thief",
+      "title_zh": "12人盗宝大师",
+      "title_en": "12-Player Treasure Thief",
+      "playerCount": 12,
+      "roles": [
+        { "name_zh": "盗宝大师", "name_en": "Treasure Thief", "count": 1, "icon": "poster_treasure_thief" },
+        { "name_zh": "狼王", "name_en": "Wolf King", "count": 1, "icon": "poster_wolf_king" },
+        { "name_zh": "狼人", "name_en": "Werewolf", "count": 2, "icon": "poster_wolf" },
+        { "name_zh": "平民", "name_en": "Villager", "count": 5, "icon": "poster_villager" },
+        { "name_zh": "通灵师", "name_en": "Spirit Caller", "count": 1, "icon": "poster_spirit_caller" },
+        { "name_zh": "毒师", "name_en": "Poisoner", "count": 1, "icon": "poster_poisoner" },
+        { "name_zh": "摄梦人", "name_en": "Dream Catcher", "count": 1, "icon": "poster_dream_catcher" },
+        { "name_zh": "猎人", "name_en": "Hunter", "count": 1, "icon": "poster_hunter" },
+        { "name_zh": "蒙面人", "name_en": "Masked Man", "count": 1, "icon": "poster_masked_man" }
+      ],
+      "nightSequence": [
+        {
+          "actorId": "treasureThief",
+          "actionKey": "disguise",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "盗宝大师请睁眼，请选择今晚要伪装的身份。",
+          "judgeScript_en": "Treasure Thief, open your eyes. Choose your disguise target."
+        },
+        {
+          "actorId": "dreamCatcher",
+          "actionKey": "sleepwalk",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "摄梦人请睁眼，请选择今晚的梦游者。",
+          "judgeScript_en": "Dream Catcher, open your eyes. Choose tonight's Sleepwalker."
+        },
+        {
+          "actorId": "werewolf",
+          "actionKey": "kill",
+          "timing": "everyNight",
+          "fakeWakePolicy": "never",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "狼人请睁眼，请选择今晚要击杀的目标。狼王请手势示意。",
+          "judgeScript_en": "Werewolves, open your eyes. Choose your kill target. Wolf King, signal with gestures."
+        },
+        {
+          "actorId": "poisoner",
+          "actionKey": "poison",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "GenericNightPanel",
+          "judgeScript_zh": "毒师请睁眼，你是否使用毒药？",
+          "judgeScript_en": "Poisoner, open your eyes. Do you wish to use your poison?"
+        },
+        {
+          "actorId": "hunter",
+          "actionKey": "confirm_gun_status",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "HunterPanel",
+          "judgeScript_zh": "猎人请睁眼，确认你的开枪状态。",
+          "judgeScript_en": "Hunter, open your eyes. Confirm your gun status."
+        },
+        {
+          "actorId": "spiritCaller",
+          "actionKey": "check_exact_role",
+          "timing": "everyNight",
+          "fakeWakePolicy": "always",
+          "panelKey": "SeerPanel",
+          "judgeScript_zh": "通灵师请睁眼，请选择今晚要查验的目标。",
+          "judgeScript_en": "Spirit Caller, open your eyes. Choose a player to investigate."
+        }
+      ],
+      "rules_zh": [ "总共发放15张身份牌。系统随机抽出1张平民、1张狼人、1张神职作为底牌扣置。", "首夜狼人无法发动击杀，首日必定无人死亡（平安日）。" ],
+      "rules_en": [ "15 cards in total. 3 cards (1 Villager, 1 Wolf, 1 God) are kept face-down as hidden reserves.", "Wolves cannot kill on the first night. Day 1 is always peaceful." ],
+      "tips_zh": [ "盗宝大师：首夜可查看三张底牌的具体身份。每晚必须最先睁眼，选择其中一张伪装并使用其技能。", "蒙面人：若夜晚受到致命伤害，当晚不会出局，直到第二天自己白天发言结束后才倒地身亡。", "毒师：只有一瓶毒药，没有解药。被毒师杀死的猎人或狼王绝对无法开枪。" ],
+      "tips_en": [ "Treasure Thief: Sees the 3 hidden cards on Night 1. Must act first every night to disguise as one and use its skill.", "Masked Man: If killed at night, survives until the end of their daytime speech before dropping dead.", "Poisoner: Has one poison and NO elixir. Poisoned Hunters or Wolf Kings cannot fire." ]
+    }
+  ]
+}

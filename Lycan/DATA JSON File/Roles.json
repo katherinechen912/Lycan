@@ -1,0 +1,292 @@
+{
+  "sectionId": "roles",
+  "factions": [
+    {
+      "id": "good_faction",
+      "name_zh": "好人阵营",
+      "name_en": "Good Faction",
+      "roles": [
+        {
+          "id": "seer",
+          "name_zh": "预言家",
+          "name_en": "Seer",
+          "icon": "poster_seer",
+          "desc_zh": "每天晚上可以查验一个玩家的身份，看TA是好人还是狼人。",
+          "desc_en": "Can investigate one player each night to see if they are Good or a Wolf.",
+          "qa_zh": [
+            { "q": "预言家能查验出玩家的具体身份吗？", "a": "不能，只能查验出对方阵营是好人还是狼人（通灵师才可以查验具体身份）。" }
+          ],
+          "qa_en": [
+            { "q": "Can the Seer know the exact role of a player?", "a": "No, they only learn the faction (Good or Wolf)." }
+          ]
+        },
+        {
+          "id": "witch",
+          "name_zh": "女巫",
+          "name_en": "Witch",
+          "icon": "poster_witch",
+          "desc_zh": "每晚可以选择解药救活一名被狼人袭击的玩家，或使用毒药使一名玩家出局。解药和毒药各只能使用一次且不能同时使用。",
+          "desc_en": "Has one Elixir to save a attacked player, and one Poison to kill. Cannot use both on the same night.",
+          "qa_zh": [
+            { "q": "女巫用掉解药后能否看到刀人信息？", "a": "不能。" },
+            { "q": "如果屠边局中只剩下一个女巫，一个平民，一个狼人，晚上女巫毒了狼人，狼人袭击了平民，谁获胜？", "a": "遵循狼刀在先原则，狼人获胜。" }
+          ],
+          "qa_en": [
+            { "q": "Can the Witch see who is attacked after using the Elixir?", "a": "No." },
+            { "q": "If only Witch, Villager, and Wolf are left, and Witch poisons Wolf while Wolf kills Villager, who wins?", "a": "Wolves win due to the 'Wolf Attack First' rule." }
+          ]
+        },
+        {
+          "id": "guard",
+          "name_zh": "守卫",
+          "name_en": "Guard",
+          "icon": "poster_guard",
+          "desc_zh": "每晚可以守护一个玩家或空守，该玩家被狼人袭击无效。两晚不能连续守护同一名玩家。",
+          "desc_en": "Can protect one player or skip. Cannot protect the same player two nights in a row.",
+          "qa_zh": [
+            { "q": "守卫能守住女巫的毒药吗？", "a": "不能。守卫的技能只对狼刀有效。" },
+            { "q": "如果守卫守了被女巫救了的目标会怎样？", "a": "目标第二天会出局，这种情况被称为同守同救或奶穿了。" },
+            { "q": "守卫连续两晚守护自己会怎样？", "a": "规则不允许连续两晚守护同一名玩家。" }
+          ],
+          "qa_en": [
+            { "q": "Can the Guard block the Witch's poison?", "a": "No, it only blocks Wolf attacks." },
+            { "q": "What if a player is Guarded AND Saved by the Witch?", "a": "They die from Over-healing." }
+          ]
+        },
+        {
+          "id": "hunter",
+          "name_zh": "猎人",
+          "name_en": "Hunter",
+          "icon": "poster_hunter",
+          "desc_zh": "出局后可以选择对一名玩家开枪，使TA一并出局。",
+          "desc_en": "Upon elimination, can shoot one player to eliminate them as well.",
+          "qa_zh": [
+            { "q": "猎人什么时候不能开枪？", "a": "在夜晚被女巫毒掉、被摄梦人梦游出局、殉情出局时，都不能开枪。" }
+          ],
+          "qa_en": [
+            { "q": "When can the Hunter NOT shoot?", "a": "If poisoned by Witch, killed by Dream Catcher, or died of heartbreak (Cupid)." }
+          ]
+        },
+        {
+          "id": "spirit_caller",
+          "name_zh": "通灵师",
+          "name_en": "Spirit Caller",
+          "icon": "poster_spirit_caller",
+          "desc_zh": "每晚可以查验一名玩家的具体身份。",
+          "desc_en": "Can investigate one player each night to learn their EXACT role card.",
+          "qa_zh": [
+            { "q": "通灵师可以查验自己吗？", "a": "不可以。" },
+            { "q": "通灵师可以重复查验已经查验过的玩家身份吗？", "a": "不可以。" },
+            { "q": "机械狼被通灵师查验，会被查出什么？", "a": "只要机械狼释放过模仿技能，都会被查验出模仿后的身份。若未模仿，则查验为【机械狼】。" }
+          ],
+          "qa_en": [
+            { "q": "Can Spirit Caller investigate themselves or the same target twice?", "a": "No." },
+            { "q": "What happens if they investigate the Mech Wolf?", "a": "They will see the role the Mech Wolf copied. If no copy yet, they see 'Mech Wolf'." }
+          ]
+        },
+        {
+          "id": "idiot",
+          "name_zh": "白痴",
+          "name_en": "Idiot",
+          "icon": "poster_idiot",
+          "desc_zh": "被放逐时翻牌公布自己的身份，以免除这次放逐的效果。技能发动后本局剩余时间不能参与投票也不能被投票。",
+          "desc_en": "If exiled, reveal role to survive. Cannot vote or be voted against for the rest of the game.",
+          "qa_zh": [
+            { "q": "如果白痴是警长，被公投出局会怎么样？", "a": "白痴会发动技能免除被放逐，但接下来依然会发表遗言，移交或撕掉警徽。接下来的时间内白痴丧失投票权与被投票权，且无法成为移交警徽的目标。" }
+          ],
+          "qa_en": [
+            { "q": "What if the Idiot is Sheriff and gets exiled?", "a": "They survive, but must leave last words and pass/tear the badge. They lose all voting rights." }
+          ]
+        },
+        {
+          "id": "dream_catcher",
+          "name_zh": "摄梦人",
+          "name_en": "Dream Catcher",
+          "icon": "poster_dream_catcher",
+          "desc_zh": "每晚必须选择一名玩家成为梦游者，免疫夜间伤害。摄梦人在夜晚出局则梦游者一并出局，连续两晚成为梦游者也会出局。",
+          "desc_en": "Must select one Sleepwalker per night, who becomes immune to night damage. If Dream Catcher dies at night, Sleepwalker dies too. Dreamed twice in a row = death.",
+          "qa_zh": [
+            { "q": "摄梦人能对自己使用技能吗？", "a": "不能。摄梦人不能主动放弃使用技能。" },
+            { "q": "女巫能看到梦游者的出局信息吗？", "a": "不能，除非梦游者被狼人选中出局。女巫看到的永远是狼人选中出局的信息。" },
+            { "q": "因梦游出局的猎人或狼王能猎捕吗？", "a": "不能，且猎人和狼王不知道自己是因为梦游还是女巫的毒药出局。" },
+            { "q": "摄梦人首夜摄狼且被狼人选中出局，成为梦游者狼人在警上自曝怎么处理？", "a": "和吃毒狼人自曝身份流程相同，自曝后警徽流失但不天黑，进入放逐投票发言阶段。" }
+          ],
+          "qa_en": [
+            { "q": "Can the Dream Catcher target themselves or skip?", "a": "No." },
+            { "q": "Can Hunters/Wolf Kings shoot if they die from dreaming?", "a": "No, and they won't know if they died from poison or dreams." }
+          ]
+        },
+        {
+          "id": "masked_man",
+          "name_zh": "蒙面人",
+          "name_en": "Masked Man",
+          "icon": "poster_masked_man",
+          "desc_zh": "入夜若受到致命伤害，被动发动技能进入濒死状态，当晚不会死亡。",
+          "desc_en": "If fatally wounded at night, enters a dying state and survives the night.",
+          "qa_zh": [
+            { "q": "蒙面人夜间被杀什么时候才会出局？", "a": "濒死存活到第二天白天，在自己发完言结束后，才会当场倒地死亡。" }
+          ],
+          "qa_en": [
+            { "q": "When does the Masked Man die if killed at night?", "a": "They survive until they finish their daytime speech the next day, then drop dead." }
+          ]
+        },
+        {
+          "id": "poisoner",
+          "name_zh": "毒师",
+          "name_en": "Poisoner",
+          "icon": "poster_poisoner",
+          "desc_zh": "拥有一瓶毒药，可在夜间毒杀一名玩家。没有解药。",
+          "desc_en": "Has one bottle of Poison. Has NO Elixir.",
+          "qa_zh": [
+            { "q": "毒师能救人吗？", "a": "不能，毒师取代了女巫的位置，但只有毒药。" }
+          ],
+          "qa_en": [
+            { "q": "Can the Poisoner save anyone?", "a": "No, they only possess poison." }
+          ]
+        },
+        {
+          "id": "villager",
+          "name_zh": "平民",
+          "name_en": "Villager",
+          "icon": "poster_villager",
+          "desc_zh": "无特殊技能。白天通过听取发言进行逻辑推理进行投票。",
+          "desc_en": "No special abilities. Relies on logic and speeches.",
+          "qa_zh": [
+            { "q": "平民在夜间能获得信息吗？", "a": "不能，平民是绝对的闭眼玩家。" }
+          ],
+          "qa_en": [
+            { "q": "Do Villagers get any night info?", "a": "No, they keep their eyes closed." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wolf_faction",
+      "name_zh": "狼人阵营",
+      "name_en": "Wolf Faction",
+      "roles": [
+        {
+          "id": "wolf",
+          "name_zh": "狼人",
+          "name_en": "Werewolf",
+          "icon": "poster_wolf",
+          "desc_zh": "每晚可以袭击一名玩家。",
+          "desc_en": "Can attack one player each night.",
+          "qa_zh": [
+            { "q": "狼人自曝是干嘛用的？", "a": "狼人自曝能立刻打断当前玩家的发言，跳过白天剩余流程，公布出局信息后立刻进入天黑。" },
+            { "q": "只有狼人可以自曝吗？", "a": "所有狼人阵营都可以自曝，包括白狼王等。" },
+            { "q": "首夜吃了毒的狼人警长竞选时也可以自曝吗？", "a": "可以。" },
+            { "q": "双爆吞警徽规则是怎么回事？", "a": "第一天警上自爆只吞发言直接天黑，第二天退水环节若再有狼人自爆，警徽才会流失。若产生平票PK，发言时有狼人自爆，警徽也流失。" },
+            { "q": "狼人在夜间袭击目标意见不统一怎么办？", "a": "所有狼人弃刀则为空刀，出刀意见不统一时按多数意见处理，刀数相同则随机选择一个目标。" }
+          ],
+          "qa_en": [
+            { "q": "What is Wolf self-destruction?", "a": "It interrupts speeches, skips the day phase, and forces the night phase instantly." },
+            { "q": "What if Wolves disagree on a night target?", "a": "Majority rules. If tied, a random target among the tied options is killed." }
+          ]
+        },
+        {
+          "id": "white_wolf_king",
+          "name_zh": "白狼王",
+          "name_en": "White Wolf King",
+          "icon": "poster_white_wolf",
+          "desc_zh": "自曝时候可以选择一名玩家，使其一并出局。",
+          "desc_en": "When self-destructing, can take one player to die with them.",
+          "qa_zh": [
+            { "q": "双爆吞警徽的情况下，被毒的白狼王自曝会怎么样？", "a": "自曝后无法发动带人技能，接下来公布出局讯息后天黑。" },
+            { "q": "白狼王带走的人可以发表遗言吗？", "a": "不可以，白狼王自爆后双方双双出局，且都没有遗言。" }
+          ],
+          "qa_en": [
+            { "q": "If a poisoned White Wolf King explodes, what happens?", "a": "They explode but CANNOT use their ability to take someone with them." }
+          ]
+        },
+        {
+          "id": "wolf_king",
+          "name_zh": "狼王",
+          "name_en": "Wolf King",
+          "icon": "poster_wolf_king",
+          "desc_zh": "出局后可以选择一名玩家，使TA一并出局。",
+          "desc_en": "Upon elimination, can shoot one player to die with them.",
+          "qa_zh": [
+            { "q": "狼王自曝后可以发动技能吗？", "a": "不能。被女巫毒出局、被摄梦人梦游出局、殉情出局也无法发动带人技能。" }
+          ],
+          "qa_en": [
+            { "q": "Can the Wolf King use their skill if they self-destruct?", "a": "No. Also cannot use it if poisoned, dreamed, or heartbroken." }
+          ]
+        },
+        {
+          "id": "mech_wolf",
+          "name_zh": "机械狼",
+          "name_en": "Mech Wolf",
+          "icon": "poster_mech_wolf",
+          "desc_zh": "不能自曝，夜间无法参与狼队讨论。首夜可选择一名玩家进行模仿，获得其技能。",
+          "desc_en": "Cannot self-destruct or meet Wolves. Copies one player's ability on Night 1.",
+          "qa_zh": [
+            { "q": "机械狼模仿狼人角色会怎样？", "a": "不会获得对方的狼技能，只会获得一次性的【破盾狼爪】技能。在其他狼出局后，夜晚刀人可无视解药或守卫必杀两人。" },
+            { "q": "机械狼只有第一夜可以使用技能吗？", "a": "不是，只要本局中未模仿过他人身份，都可发动技能模仿。" },
+            { "q": "机械狼模仿女巫技能后，会同时有解药和毒药吗？", "a": "不会，只会拥有一瓶毒药，没有解药。" }
+          ],
+          "qa_en": [
+            { "q": "Does copying the Witch give both potions?", "a": "No, it only gives the Poison." },
+            { "q": "Can it only use its ability on Night 1?", "a": "It can use it any night as long as it hasn't copied anyone yet." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special_faction",
+      "name_zh": "特殊阵营 (及附加身份)",
+      "name_en": "Special & Status",
+      "roles": [
+        {
+          "id": "sheriff",
+          "name_zh": "警长",
+          "name_en": "Sheriff",
+          "icon": "poster_sheriff",
+          "desc_zh": "附加身份。第一天白天通过投票选举产生。警长可决定发言顺序，在白天最后一个发言，且放逐投票记为1.5票。出局后可移交或撕毁警徽。",
+          "desc_en": "An elected status, not a base role. Gets 1.5 votes, decides speaking order, and speaks last. Can pass or destroy the badge upon death.",
+          "qa_zh": [
+            { "q": "狼人可以当警长吗？", "a": "可以。任何阵营的玩家只要在警长竞选中得票最多，都可以成为警长。" },
+            { "q": "警长出局后必须移交警徽吗？", "a": "不必须。警长可以选择移交警徽给场上任意存活玩家，也可以选择撕毁警徽（本局游戏将不再有警长）。" },
+            { "q": "警长如果在夜间被杀，第二天还有警长吗？", "a": "警长夜间被杀（或白天被放逐），会在发表遗言后进行移交/撕毁警徽的操作。" }
+          ],
+          "qa_en": [
+            { "q": "Can a Wolf be the Sheriff?", "a": "Yes. Any player with the most votes becomes Sheriff." },
+            { "q": "Must the Sheriff pass the badge upon death?", "a": "No, they can choose to destroy it, leaving the village without a Sheriff." }
+          ]
+        },
+        {
+          "id": "cupid",
+          "name_zh": "丘比特",
+          "name_en": "Cupid",
+          "icon": "poster_cupid",
+          "desc_zh": "首夜在狼人行动前，选择任意两名玩家成为情侣。若情侣双方都为好人，则丘比特与好人胜利条件相同；若均为狼人，则与狼人胜利条件相同；若分别为好人和狼人，则丘比特与情侣成为第三方阵营，胜利条件为所有其他玩家出局。",
+          "desc_en": "Links two players as Lovers. Takes the Good or Wolf win condition if the Lovers are of the same faction. If the Lovers are mixed, they form a 3rd Faction and must eliminate everyone else.",
+          "qa_zh": [
+            { "q": "丘比特算神民牌吗？", "a": "丘比特既不算神民牌，也不算民牌，也不算狼人牌，但被预言家查验为好人。丘比特也无法获得神民通用称号。" },
+            { "q": "丘比特存在时，好人和狼人的胜利条件有变化吗？", "a": "如果情侣没形成第三方阵营，条件和原来一样；如果形成了第三方阵营，好人和狼人在原来的胜利条件基础上还要加一条：必须放逐或击杀情侣（但不需要放逐或击杀丘比特）。" },
+            { "q": "因殉情出局的猎人或狼王可以发动技能吗？", "a": "不可以。若A和B为情侣，A为猎人，B中刀导致A因殉情出局，则A不可开枪。" }
+          ],
+          "qa_en": [
+            { "q": "Is Cupid a God or Villager?", "a": "Neither, but checks as Good to the Seer." },
+            { "q": "Can Hunters/Wolf Kings shoot if they die from heartbreak?", "a": "No. Dying of heartbreak prevents skill activation." }
+          ]
+        },
+        {
+          "id": "treasure_thief",
+          "name_zh": "盗宝大师",
+          "name_en": "Treasure Thief",
+          "icon": "poster_treasure_thief",
+          "desc_zh": "首夜查看三张底牌的具体身份。每晚选择其中一张伪装并使用其技能。",
+          "desc_en": "Sees 3 hidden cards on Night 1. Disguises as one each night to use its skill.",
+          "qa_zh": [
+            { "q": "盗宝大师的胜利条件和阵营是什么？", "a": "如果系统扣置的三张牌堆中有狼人角色，本局即为狼人阵营，与狼人胜利条件相同；反之则为好人阵营。" },
+            { "q": "盗宝大师可以连续两晚伪装成同一张牌吗？", "a": "不能。" }
+          ],
+          "qa_en": [
+            { "q": "Which faction is the Treasure Thief?", "a": "If there is a Wolf in the 3 hidden reserve cards, they join the Wolf Faction. Otherwise, Good Faction." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "sectionId": "flow",
+  "phases": [
+    {
+      "phaseGroup": "night",
+      "title_zh": "夜晚流程",
+      "title_en": "Night Phase",
+      "steps": [
+        { "id": "night_start", "desc_zh": "游戏开始，进入夜晚阶段。天黑请闭眼。", "desc_en": "Game starts, entering night phase. Close eyes." },
+        { "id": "night_actions", "desc_zh": "系统按当前板子规则，依次唤醒需要行动的狼人、女巫、预言家、守卫等角色。平民不行动。", "desc_en": "System awakens active roles (Wolves, Gods) in strict order. Villagers sleep." }
+      ]
+    },
+    {
+      "phaseGroup": "sheriff_election",
+      "title_zh": "上警流程",
+      "title_en": "Sheriff Election Phase",
+      "steps": [
+        { "id": "sheriff_run", "desc_zh": "夜晚结束，进入警长竞选。想竞选的玩家报名（警上玩家），未报名的为警下玩家。", "desc_en": "Night ends. Candidates register for Sheriff (On-Run). Others are Off-Run." },
+        { "id": "sheriff_speech", "desc_zh": "警上玩家按顺序发言，中途可以退水。", "desc_en": "Candidates speak in order. They may drop out mid-way." },
+        { "id": "sheriff_vote", "desc_zh": "发言完毕，警下玩家投票。得票最多者当选警长。", "desc_en": "Speeches end. Off-Run players vote. Most votes wins Sheriff." },
+        { "id": "sheriff_pk", "desc_zh": "若平票，进入 PK 发言阶段。平票玩家依次发言后再次投票。若再次平票，警徽流失（本局无警长）。", "desc_en": "If tie, PK speeches occur followed by a re-vote. If tie again, Badge is lost forever." }
+      ]
+    },
+    {
+      "phaseGroup": "explosion_rules",
+      "title_zh": "狼人自爆规则 (吞警徽)",
+      "title_en": "Wolf Explosion Rules",
+      "steps": [
+        { "id": "single_explosion", "desc_zh": "【单爆吞警徽】：狼人在警上发言时自爆，公布死讯后，直接中断发言，警徽流失，直接进入黑夜。", "desc_en": "Single Explosion: Wolf explodes during Sheriff speeches. Badge is lost, skips day, goes straight to night." },
+        { "id": "double_explosion_1", "desc_zh": "【双爆吞警徽 - 第一爆】：第一天警上自爆，直接天黑（无论是否吃毒）。", "desc_en": "Double Explosion (Part 1): Wolf explodes on Day 1 election. Goes straight to night." },
+        { "id": "double_explosion_2", "desc_zh": "【双爆吞警徽 - 第二爆】：第二天如果再有狼人自爆，警徽才流失，直接天黑。", "desc_en": "Double Explosion (Part 2): If a SECOND Wolf explodes on Day 2, Badge is finally lost, goes to night." }
+      ]
+    },
+    {
+      "phaseGroup": "day",
+      "title_zh": "白天流程",
+      "title_en": "Day Phase",
+      "steps": [
+        { "id": "casualty_announce", "desc_zh": "法官宣布昨夜出局情况（死讯）。若多死，按号码从小到大公布。若无人死亡则报平安夜。", "desc_en": "Announce night casualties. If multiple, announce by lowest seat number. Or announce Peaceful Night." },
+        { "id": "death_speech", "desc_zh": "出局玩家发表遗言（仅首夜死者和白天被放逐者有遗言，根据具体板子规则而定）。", "desc_en": "Eliminated players leave last words (usually only Day 1 night victims and day exiles)." },
+        { "id": "day_discussion", "desc_zh": "若有警长，警长决定从自己死左或死右开始发言。若无警长，从死左/死右或随机顺序发言。", "desc_en": "Sheriff decides speech order (left/right of dead). If no Sheriff, it is random or fixed." },
+        { "id": "day_vote", "desc_zh": "发言结束，开始放逐投票。警长票算 1.5 票。得票最多者出局并留遗言。", "desc_en": "Vote for exile. Sheriff vote counts as 1.5. Most votes is eliminated and leaves last words." },
+        { "id": "day_pk", "desc_zh": "若平票则 PK 发言并重新投票。若再次平票，则当天平安日，无人出局。", "desc_en": "If tie, PK speeches and re-vote. If tie again, peaceful day, no one is exiled." },
+        { "id": "anytime_explosion", "desc_zh": "白天流程中，狼人可随时自爆，立即终止白天流程，进入夜晚。", "desc_en": "Wolves can explode at ANY time during the day to immediately force the night phase." }
+      ]
+    }
+  ]
+}

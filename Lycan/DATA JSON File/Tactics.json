@@ -1,0 +1,29 @@
+{
+  "sectionId": "tactics",
+  "tactics": [
+    {
+      "name_zh": "警徽流 2.0 (防爆战术)",
+      "name_en": "Badge Flow 2.0 (Anti-Explosion)",
+      "description_zh": "高阶预言家必备。不仅要报第一晚的验人，还要连续报出【今晚】和【明晚】要验的两个目标（例如：今晚验A，明晚验B）。\n规则：如果A、B都是好人，预言家死后【撕毁警徽】；如果A、B中有一狼，把警徽【飞给好人】；如果A、B都是狼，把警徽【飞给外置位的好人】。这样即使狼人自爆强行进入黑夜，预言家也能通过警徽的去向传递两天的验人信息。",
+      "description_en": "Advanced Seer tactic. Announce two upcoming targets (e.g., A and B). If both are Good, tear the badge upon death. If one is Good, pass the badge to them. If both are Wolves, pass it to an unverified Good player. This defeats Wolf self-destruction tactics."
+    },
+    {
+      "name_zh": "狼队标准格式：四狼分工",
+      "name_en": "Wolf Formation: The 4-Split",
+      "description_zh": "在高端局中，四名狼人绝对不能打同一套逻辑，必须分工协作：\n1. 【悍跳狼】：拼死抢夺预言家身份和警徽。\n2. 【冲锋狼】：强势站边悍跳狼，为其摇旗呐喊，攻击真预言家。\n3. 【倒钩狼】：假装好人，站边真预言家，通过卖掉悍跳狼队友来做高自己身份，活到决赛圈。\n4. 【深水狼】：不站边，少发言，伪装成毫无信息的平民，躲避预言家查验。",
+      "description_en": "Pro Wolves split roles to avoid being wiped out: \n1. Fake Claimer (steals Seer). \n2. Charger (aggressively supports the Fake). \n3. Deep Cover (supports the True Seer to look innocent). \n4. Deep Water (acts like a clueless Villager, stays hidden)."
+    },
+    {
+      "name_zh": "阴阳倒钩 (垫飞)",
+      "name_en": "Reverse Deep Cover (Boosting)",
+      "description_zh": "极具迷惑性的狼人高级战术。狼人A故意站队【真预言家】，但A在发言时故意聊得极差、充满逻辑漏洞，甚至表现出强烈的“狼味”。好人听到A的烂发言，会认为“A是一头冲锋狼”，从而反向推导“A支持的预言家一定是假预言家”，最终把真预言家投票出局。这叫“把真预言家垫飞”。",
+      "description_en": "A highly deceptive Wolf tactic. Wolf A supports the TRUE Seer, but intentionally speaks with terrible logic and sounds extremely guilty. The village assumes A is a Wolf, and therefore concludes the Seer they support MUST be the fake. This gets the True Seer voted out."
+    },
+    {
+      "name_zh": "搏杀预言家 (查杀飞局)",
+      "name_en": "Sniper Fake Claim (Blind Kill)",
+      "description_zh": "悍跳狼在警上发言时，直接向警下（未竞选警长）的一名未知玩家丢一个“查杀”（谎称验了他是狼）。如果运气好，正好丢到了真预言家头上，真预言家的防守发言会非常被动；如果丢到了有自证能力的神职（如猎人、白痴）头上，则立即认怂，称为“踢到铁板”。",
+      "description_en": "The Fake Seer throws a random 'Vetted Wolf' accusation at a player not running for Sheriff. If they accidentally hit the True Seer, the True Seer is put in a terrible defensive position. If they hit a Hunter/Idiot, it's a disaster."
+    }
+  ]
+}

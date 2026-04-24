@@ -1,0 +1,41 @@
+{
+  "sectionId": "lexicon",
+  "terms": [
+    { "category": "action", "term_zh": "刀", "term_en": "Kill / Knife", "definition_zh": "狼人晚上投票杀一名角色。", "definition_en": "Wolves voting to kill a player at night." },
+    { "category": "action", "term_zh": "空刀", "term_en": "Empty Kill", "definition_zh": "狼人晚上没杀人（主动放弃或未能统一意见）。", "definition_en": "Wolves choosing not to kill anyone, or failing to reach a consensus." },
+    { "category": "action", "term_zh": "自刀", "term_en": "Self-Kill", "definition_zh": "狼人晚上杀自己，通常为了骗取女巫解药。", "definition_en": "A Wolf killing themselves at night, usually to trick the Witch into saving them." },
+    { "category": "action", "term_zh": "验 / 摸", "term_en": "Check / Investigate", "definition_zh": "预言家在晚上查验一名角色。", "definition_en": "The Seer investigating a player at night." },
+    { "category": "action", "term_zh": "带", "term_en": "Take Away (Shoot)", "definition_zh": "猎人出局后开枪杀一名角色，取“带走”之意。", "definition_en": "The Hunter shooting a player upon elimination." },
+    { "category": "action", "term_zh": "出 / 推 / 归票", "term_en": "Vote Out / Exile", "definition_zh": "决定令一名角色被投票出局。通常由场上坐定的好人（如警长）做出决定，号召其他人跟票。", "definition_en": "Leading the village to vote out a specific player." },
+    { "category": "action", "term_zh": "抗推", "term_en": "Scapegoat (Push)", "definition_zh": "在不确定狼人的情况下，推有理由推的人，或发言差的好人出局。狼人常找好人抗推来代替自己出局。", "definition_en": "Voting out a suspicious Good player instead of a Wolf; Wolves often 'push' Good players to survive." },
+    { "category": "action", "term_zh": "绑票 / 冲票", "term_en": "Block Vote / Charge", "definition_zh": "好人票数不足或分票时，坏人统一投票将一名好人投出局。", "definition_en": "Wolves voting together en masse to eliminate a Good player when Good votes are split." },
+    { "category": "action", "term_zh": "跳", "term_en": "Claim", "definition_zh": "声称自己是某种身份。例如：1号玩家跳预言家。", "definition_en": "Publicly stating you have a specific role." },
+    { "category": "action", "term_zh": "对跳", "term_en": "Counter-Claim", "definition_zh": "两个或以上的角色均声称自己是同一种特权身份（如两个预言家）。", "definition_en": "Two or more players claiming the exact same unique role." },
+    { "category": "action", "term_zh": "踩", "term_en": "Accuse (Step On)", "definition_zh": "一名角色认为另一名角色不做好（有狼面）。", "definition_en": "Accusing another player of being suspicious or a Wolf." },
+    { "category": "action", "term_zh": "捞", "term_en": "Defend (Fish Out)", "definition_zh": "一名角色认为另一名被怀疑的角色是好人，为其辩护。", "definition_en": "Defending a suspected player and vouching for their innocence." },
+    { "category": "action", "term_zh": "抿", "term_en": "Probe / Read", "definition_zh": "要求某人明确报身份，或通过发言和表情猜测某人的身份。", "definition_en": "Guessing or forcing someone to reveal their role through psychological reads." },
+    { "category": "action", "term_zh": "反水", "term_en": "Reverse Water", "definition_zh": "被预言家查验并发“金水”（好人身份）后，不认可对方的验人，拒绝承认对方是预言家。", "definition_en": "A player who is verified as Good by a Seer, but refuses to believe that Seer is real." },
+    { "category": "action", "term_zh": "退水", "term_en": "Drop Out", "definition_zh": "竞选警长中途放弃竞选；或先跳了某身份后又承认自己不是。", "definition_en": "Withdrawing from the Sheriff election, or retracting a previous role claim." },
+
+    { "category": "status", "term_zh": "金水", "term_en": "Golden Water", "definition_zh": "预言家查验后确定的好人；或因特定刀法被全场认定的好人。", "definition_en": "A confirmed Good player, either by Seer check or sheer game logic." },
+    { "category": "status", "term_zh": "银水", "term_en": "Silver Water", "definition_zh": "女巫晚上用解药救的人。", "definition_en": "The player saved by the Witch's Elixir at night." },
+    { "category": "status", "term_zh": "查杀", "term_en": "Vetted Wolf", "definition_zh": "预言家查验后确定对方不是好人。", "definition_en": "A player verified as a Wolf by the Seer." },
+    { "category": "status", "term_zh": "悍跳", "term_en": "Fake Claim", "definition_zh": "狼人强悍地冒充神职（多为预言家）。", "definition_en": "A Wolf aggressively and falsely claiming a God role." },
+    { "category": "status", "term_zh": "坐定", "term_en": "Confirmed", "definition_zh": "某角色身份彻底坐实，不再有人怀疑。", "definition_en": "A player whose role is absolutely proven and trusted by everyone." },
+    { "category": "status", "term_zh": "做好", "term_en": "Looking Good", "definition_zh": "一名角色在发言、逻辑、投票上被认为是好人的可能性较高。", "definition_en": "A player whose actions and logic make them seem highly likely to be Good." },
+    { "category": "status", "term_zh": "特权 / 神牌", "term_en": "Gods / Powers", "definition_zh": "指代有技能的好人角色（预女猎守等），与平民区分。", "definition_en": "Good players with special abilities, distinct from regular Villagers." },
+    { "category": "status", "term_zh": "倒牌", "term_en": "Fallen (Dead)", "definition_zh": "特指角色在夜晚被刀杀出局，也可泛指出局。", "definition_en": "A player who has been eliminated, usually specifically killed at night." },
+    { "category": "status", "term_zh": "水包", "term_en": "Water Balloon (Test)", "definition_zh": "丢个水包给某人，即假装怀疑他，看他如何反应和自辩。", "definition_en": "Throwing a fake accusation at someone just to test their reaction." },
+    { "category": "status", "term_zh": "票型", "term_en": "Voting Pattern", "definition_zh": "谁投了谁的票，好人通过票型来分析团队阵营。", "definition_en": "The record of who voted for whom, used to analyze factions." },
+    { "category": "status", "term_zh": "场外 / 贴脸", "term_en": "Metagaming / Swearing", "definition_zh": "利用夜晚声音、动静等游戏外信息判断身份；或使用情绪化、发毒誓的方式强行自证。", "definition_en": "Using out-of-game info (noises) or swearing toxic oaths to prove one's role. Heavily frowned upon." },
+
+    { "category": "position", "term_zh": "警上 / 警下", "term_en": "On-Run / Off-Run", "definition_zh": "警上指参与警长竞选的角色；警下指不参与竞选、拥有投票权的角色。", "definition_en": "On-Run: Candidates for Sheriff. Off-Run: Non-candidates who vote." },
+    { "category": "position", "term_zh": "前置位 / 后置位", "term_en": "Early / Late Position", "definition_zh": "发言顺序靠前或靠后。后置位通常能获取更多信息再发言。", "definition_en": "Speaking early or late in the round. Late positions have an information advantage." },
+    { "category": "position", "term_zh": "外置位", "term_en": "Outside Position", "definition_zh": "预言家警徽流（承诺要验的人）之外的其他人。", "definition_en": "Players who are not targeted by the Seer's announced upcoming investigations." },
+    { "category": "position", "term_zh": "坑 (神坑/民坑/狼坑)", "term_en": "Slots (God/Villager/Wolf)", "definition_zh": "位置的名额。例如“民坑满了”意指跳平民的人太多，其中必定有狼伪装。", "definition_en": "The mathematical slots for roles. If too many claim Villager, the 'Villager slots are full', meaning Wolves are hiding there." },
+
+    { "category": "wolf", "term_zh": "深水狼", "term_en": "Deep Water Wolf", "definition_zh": "隐藏极深、活到最后，通常全程伪装成普通平民，不轻易发动技能的狼。", "definition_en": "A Wolf who stays hidden until the end, acting exactly like a clueless Villager." },
+    { "category": "wolf", "term_zh": "倒钩狼", "term_en": "Deep Cover Wolf", "definition_zh": "表面上一直用好人方式帮好人玩，甚至出卖狼队友，实际上是卧底在好人阵营的狼。", "definition_en": "A Wolf who plays exactly like a Good player, even throwing teammates under the bus to survive." },
+    { "category": "wolf", "term_zh": "煽动狼 / 冲锋狼", "term_en": "Instigator / Charger", "definition_zh": "煽动场上气氛，为悍跳的狼队友造势，拉拢好人抗推无辜者。发言极具感染力。", "definition_en": "A highly charismatic Wolf who aggressively pushes the fake Seer's narrative to manipulate Good players." }
+  ]
+}

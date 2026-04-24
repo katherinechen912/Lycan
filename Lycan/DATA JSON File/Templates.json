@@ -1,0 +1,65 @@
+{
+  "sectionId": "templates",
+  "templates": [
+    {
+      "id": "seer_sheriff_good",
+      "roleId": "seer",
+      "title_zh": "预言家 - 警上发金水",
+      "title_en": "Seer - Golden Water on Day 1",
+      "scenario_zh": "你在第一天参与警长竞选，且昨晚查验了一个好人。",
+      "scenario_en": "You are running for Sheriff and checked a Good player last night.",
+      "script_zh": "我是全场唯一真预言家。昨晚我验了【X号】，TA是我的金水（好人）。我验TA的心路历程是【因为TA的面相/想保一个警下的人】。我的警徽流是：今晚先验【Y号】，明晚验【Z号】。请所有好人把警长票投给我，如果有任何人跟我对跳，全都是狼，今天直接出对跳的狼。",
+      "script_en": "I am the only true Seer. Last night I checked [X], they are Golden Water (Good). I checked them because [reason]. My Badge Flow is [Y] tonight, then [Z] tomorrow. Good players, vote me for Sheriff. Anyone counter-claiming is a Wolf, and we exile them today."
+    },
+    {
+      "id": "seer_sheriff_wolf",
+      "roleId": "seer",
+      "title_zh": "预言家 - 警上发查杀",
+      "title_en": "Seer - Vetted Wolf on Day 1",
+      "scenario_zh": "你在第一天参与警长竞选，且昨晚查验出一个狼人。",
+      "scenario_en": "You are running for Sheriff and checked a Wolf last night.",
+      "script_zh": "我是真预言家，昨晚查杀【X号】！今天没有任何表水空间，全票把【X号】打飞。我的警徽流是顺验【Y号】和【Z号】。请警下玩家认清我的底牌，给我上票，今天出【X号】如果是个好人，明天你们把我出了。",
+      "script_en": "I am the Seer. Checked [X] last night, they are a Wolf! No excuses today, we unanimously vote [X] out. My Badge Flow is [Y] and [Z]. Non-candidates, vote for me. If [X] turns out to be Good, you can exile me tomorrow."
+    },
+    {
+      "id": "witch_lead",
+      "roleId": "witch",
+      "title_zh": "女巫 - 报银水带队",
+      "title_en": "Witch - Reporting Silver Water & Leading",
+      "scenario_zh": "场上局势混乱，你需要亮明女巫身份来带领好人投票。",
+      "scenario_en": "The situation is chaotic. You need to reveal you are the Witch to lead the vote.",
+      "script_zh": "我底牌是女巫，昨晚的银水（我救的人）是【X号】。目前场上【Y号】和【Z号】都在跳预言家，我听下来觉得【Y号】更像真的。今天我强势带队，所有人跟我一起投票把【Z号】出了。如果今晚我不死，我会把毒药洒在【A号】身上，谁也别想拦我。",
+      "script_en": "I am the Witch. I saved [X] last night (Silver Water). Between the two Seer claims [Y] and [Z], [Y] sounds more genuine. I am leading the vote today: everyone vote out [Z]. If I survive tonight, I will poison [A], no arguments."
+    },
+    {
+      "id": "villager_defend",
+      "roleId": "villager",
+      "title_zh": "平民 - 标准表水自证",
+      "title_en": "Villager - Clearing the Water",
+      "scenario_zh": "你是一个没有技能的平民，却被别人怀疑或成为了抗推位。",
+      "scenario_en": "You are a Villager without abilities, but you are suspected and pushed for exile.",
+      "script_zh": "我底牌就是一张干干净净的闭眼平民。警上没举手是因为我没有技能，不敢乱添乱。刚才听了一圈，我觉得【X号】的逻辑很清晰，我偏向认TA是好人；但【Y号】一直在浑水摸鱼，非常有狼面。今天我会跟着真神牌走，请大家不要把票挂在我身上，去出外置位的狼。",
+      "script_en": "My card is a clean, blind Villager. I didn't run for Sheriff because I have no powers. Listening around, [X]'s logic is clear, I think they are Good. But [Y] is muddying the waters, looks like a Wolf. I will follow the Gods' votes today. Please don't waste votes on me, find the real Wolves."
+    },
+    {
+      "id": "wolf_fake_seer",
+      "roleId": "wolf",
+      "title_zh": "狼人 - 悍跳预言家",
+      "title_en": "Wolf - Fake Claiming Seer",
+      "scenario_zh": "你是狼人，为了抢夺警徽，第一天主动假冒预言家。",
+      "scenario_en": "You are a Wolf, faking the Seer role on Day 1 to steal the Sheriff badge.",
+      "script_zh": "我是预言家。昨晚验了【X号】，TA是查杀（狼人）。今天【X号】原地起跳也没用，必须出局。警下如果有谁给另一张假预言家牌投票，我就默认你们是冲锋狼。我的警徽流打在【Y号】和【Z号】。好人跟着我走，稳赢。",
+      "script_en": "I am the Seer. Checked [X] last night, they are a Wolf (Check-Kill). [X] must be exiled today, no matter what they claim. If anyone votes for the other fake Seer, I will assume you are Wolves. Badge flow is [Y] and [Z]. Follow me to win."
+    },
+    {
+      "id": "hunter_deterrence",
+      "roleId": "hunter",
+      "title_zh": "猎人 - 起跳威慑",
+      "title_en": "Hunter - Deterrence Speech",
+      "scenario_zh": "你是猎人，场上有人试图把脏水泼给你，你需要用枪管子说话。",
+      "scenario_en": "You are the Hunter. Someone is throwing dirt at you, so you speak with your gun.",
+      "script_zh": "我底牌是一把带毒的枪（猎人）。今天谁要是敢把节奏带到我身上，或者号召大家投我，我出局第一件事就是开枪把你带走。预言家今晚不用把验人机会浪费在我身上，去验【X号】或【Y号】。我今天就在这儿听你们聊，谁聊得不好，吃我一枪。",
+      "script_en": "My card is a loaded gun (Hunter). Whoever tries to push me today, if I get exiled, I will shoot you first thing. Seer, don't waste a check on me tonight, check [X] or [Y]. I'm just listening today. Speak poorly, and you catch my bullet."
+    }
+  ]
+}
